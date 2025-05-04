@@ -1,16 +1,37 @@
-Welcome to the Streaming wiki! This guide explains how to set up streaming services for movies and TV shows using Stremio, Stremio Addons and Real-Debrid.
+Welcome to the Streaming wiki! This guide explains how to set up streaming services for movies and TV shows using Real-Debrid, Stremio and Stremio Addons.
+## Introduction
+#### Real-Debrid
+Real-Debrid is a premium service that functions both as a link generator and remote torrent downloader. It converts links from file-hosting sites into direct download links while also fetching torrent content to its servers, allowing users to stream or download that content directly. This eliminates the need for using torrent apps from personal devices and provides access to cached torrents and file for instant streaming. Real-Debrid integrates with applications like Stremio (via addons like Torrentio) to deliver streaming sources with improved speed and privacy, as the service handles the downloading process on its own servers.
+> **Note:** While there are a number of debrid services, for the purpose of this guide, I will cover only Real-Debrid.
 
-## Real-Debrid
-Real-Debrid is a premium service that functions both as a link generator and remote torrent downloader. It converts links from file-hosting sites into direct download links while also fetching torrent content to its servers, allowing users to stream or download that content directly. This eliminates the need for using torrent apps from personal devices and provides access to cached torrents for instant streaming. Real-Debrid integrates with applications like Stremio (via addons like Torrentio) to deliver streaming sources with improved speed and privacy, as the service handles the downloading process on its own servers.
+#### Stremio
+Stremio is an open-source media center application that organizes and streams video content from various sources. It functions through a plugin-based system where users install "addons" to access different content libraries.  A single unified app thus provides access to Netflix, Amazon Prime, Hulu, Disney+, HBO Max,Apple TV+ and much more.
 
-## Stremio
-Stremio is an open-source media center application that organizes and streams video content from various sources. It functions through a plugin-based system where users install "addons" to access different content libraries. The base application is legal and available on multiple platforms, but the content accessible depends on the addons installed.
-
-## Torrentio/Comet
+#### Torrentio/Comet
 Torrentio and Comet are third-party addons for Stremio that scrapes torrent sites and presents the results as streamable content within the Stremio interface. It acts as a bridge between torrent sites and Stremio, allowing users to stream content from torrents without downloading the entire file first. When combined with services like Real-Debrid, they can provide access to higher quality sources.
 
+### Cost
+Stremio is free to use. The cost associated with this service is usually from Real-Debrid, which is around 4 Eur for 30 days (cheaper if a 6 month option is chosen).
 
-# 1. Install Stremio
+### Supported Platforms
+
+Stremio is available for Android, Android TV, Windows, Linux, macOS and Raspberry Pi. TVs from Samsung and LG have Stremio available on the app store. It is possible to use Stremio on Fire devices and iOS with some workarounds.
+
+  <br>
+
+## Installation
+
+**Note**  
+📌  If you are planning to setup Stremio on a TV, I recommend doing the following steps on a desktop or laptop first. Once the initial configuration is complete, then Stremio can be installed on your TV. All the plugins and configuration will be copied over.
+
+### 1. Sign up for Real-Debrid
+
+Visit [real-debrid.com](http://real-debrid.com/?id=14160056) _(affiliate link; supports me with extra premium time)_ and register for an account.  Once an account is created, choose `Premium Offers` on the top menu and pick a plan. There is no automatic renewal, so you may have to manually set an expiry reminder.
+
+<img src="https://github.com/user-attachments/assets/8d128f78-47b7-408b-8cdc-4bdfc8bac22b" alt="RD Plans" width="800">
+
+
+### 2. Install Stremio
 
     Download from [stremio.com](https://www.stremio.com/).
 
@@ -20,7 +41,7 @@ Torrentio and Comet are third-party addons for Stremio that scrapes torrent site
 
     Avoid using [web.stremio.com](https://web.stremio.com/) as it doesn't support external addons.
 
-# 2. Configure Addons
+### 3. Configure Addons
 
     Access My Addons (puzzle icon).
 
@@ -33,12 +54,7 @@ Torrentio and Comet are third-party addons for Stremio that scrapes torrent site
         Local Files
 
 
-# 3. Sign Up for Real-Debrid
 
-    Visit [real-debrid.com](https://real-debrid.com/) and register.
-
-    Choose a premium plan (e.g., 15 days for €3).
-    [Reddit+6Reddit+6Reddit+6](https://www.reddit.com/r/Stremio/comments/z5zj5y/how_to_use_stremio/?utm_source=chatgpt.com)
 
 # 4. Install Torrentio
 
