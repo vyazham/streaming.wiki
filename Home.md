@@ -5,7 +5,7 @@ Real-Debrid is a premium service that functions both as a link generator and rem
 > **Note:** While there are a number of debrid services, for the purpose of this guide, I will cover only Real-Debrid.
 
 #### Stremio
-Stremio is an open-source media center application that organizes and streams video content from various sources. It functions through a plugin-based system where users install "addons" to access different content libraries.  A single unified app thus provides access to Netflix, Amazon Prime, Hulu, Disney+, HBO Max,Apple TV+ and much more.
+Stremio is an open-source media center application that organizes and streams video content from various sources. It functions through a plugin-based system where users install "addons" to access different content libraries.  A single unified app thus provides access to Netflix, Amazon Prime, Hulu, Disney+, HBO Max, Apple TV+ and much more.
 
 #### Torrentio/Comet
 Torrentio and Comet are third-party addons for Stremio that scrapes torrent sites and presents the results as streamable content within the Stremio interface. It acts as a bridge between torrent sites and Stremio, allowing users to stream content from torrents without downloading the entire file first. When combined with services like Real-Debrid, they can provide access to higher quality sources.
@@ -22,7 +22,7 @@ Stremio is available for Android, Android TV, Windows, Linux, macOS and Raspberr
 ## Installation
 
 **Note**  
-📌  If you are planning to setup Stremio on a TV, I recommend doing the following steps on a desktop or laptop first. After this initial configuration is complete, then Stremio can be installed on your TV. All the plugins and configuration will be copied over.
+📌  If you are planning to setup Stremio on a TV, I recommend doing the following steps on a desktop or laptop first. After this initial configuration is complete, Stremio can be installed on your TV. All plugins and configuration will be copied over.
 
 ### 1. Sign up for Real-Debrid
 
@@ -59,7 +59,7 @@ Once you have a premium plan, on the top menu choose `My Devices` and note down 
 ### 4. Install and configure Torrentio
 
 * Go to [torrentio.strem.fun/configure](https://torrentio.strem.fun/configure).
-* Choose these settings initially, but feel free to experiment to something that works best for you.
+* Choose these settings initially, but feel free to experiment with something that works best for you.
   - `Providers` - Select all
   - `Sorting` - By quality then size
   - `Priority foreign language` - According to your preference (or None)
@@ -71,5 +71,15 @@ Once you have a premium plan, on the top menu choose `My Devices` and note down 
 * Click `Install` after all options have been populated. This will open Stremio with a window prompting you install the `Torrentio RD` addon. Click `Install` again in Stremio and this will complete the configuration.
 
 
-### 6. Optional (Recommended): Install Trakt TV addon
-#### TO DO
+### 5. Optional (Recommended): Install Trakt integration
+#### _TO DO_
+
+
+***
+
+You're all set! 🎉 <br>
+Now that everything is configured, you can start streaming. If you need to install Stremio on other devices like your smart TV, your settings and add-ons are synced automatically. Happy watching! 🍿
+
+> **Tips:** 
+>  - When viewing streams, choose `[RD+]` streams. These are cached on Real-Debrid servers so will stream with minimal latency.
+>  - If your internet connection is slow, choose streams that are 1080p (or lower resolutions).
