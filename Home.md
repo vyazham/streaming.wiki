@@ -22,74 +22,54 @@ Stremio is available for Android, Android TV, Windows, Linux, macOS and Raspberr
 ## Installation
 
 **Note**  
-📌  If you are planning to setup Stremio on a TV, I recommend doing the following steps on a desktop or laptop first. Once the initial configuration is complete, then Stremio can be installed on your TV. All the plugins and configuration will be copied over.
+📌  If you are planning to setup Stremio on a TV, I recommend doing the following steps on a desktop or laptop first. After this initial configuration is complete, then Stremio can be installed on your TV. All the plugins and configuration will be copied over.
 
 ### 1. Sign up for Real-Debrid
 
-Visit [real-debrid.com](http://real-debrid.com/?id=14160056) _(affiliate link; supports me with extra premium time)_ and register for an account.  Once an account is created, choose `Premium Offers` on the top menu and pick a plan. There is no automatic renewal, so you may have to manually set an expiry reminder.
+Visit [real-debrid.com](http://real-debrid.com/?id=14160056) _(affiliate link; supports me with extra premium time)_ and register for an account.  After an account is created and you are logged in, choose `Premium Offers` on the top menu and pick a plan. There is no automatic renewal, so you may have to manually set an expiry reminder.
 
-<img src="https://github.com/user-attachments/assets/8d128f78-47b7-408b-8cdc-4bdfc8bac22b" alt="RD Plans" width="800">
+<img src="https://github.com/user-attachments/assets/8d128f78-47b7-408b-8cdc-4bdfc8bac22b" alt="RD Plans" width="800">  <br>
+
+Once you have a premium plan, on the top menu choose `My Devices` and note down the long string of characters under `API Private Token`. We will use this token later on when configuring Stremio addons. You do not need to click `Refresh` on this section.  <br>
+
+<img src="https://github.com/user-attachments/assets/c8267585-cfdf-4688-8465-aef6f9a9742b" alt="RD Plans" width="800">  <br>
+
 
 
 ### 2. Install Stremio
 
-    Download from [stremio.com](https://www.stremio.com/).
+* Visit [stremio.com](https://www.stremio.com/register) and create an account. 
+* From the `Downloads` tab, download and install the appropriate version for your PC, if you plan to configure it first on a desktop or laptop. 
+> **Note:** The _stable_ version is recommended.
+* For Windows 10 & 11 users, if you get prompted by Windows Firewall, allow access to `Public Networks`.
 
-    Create an account and log in.
 
-    Prefer version 4.4 over beta 5 for stability.
-
-    Avoid using [web.stremio.com](https://web.stremio.com/) as it doesn't support external addons.
 
 ### 3. Configure Addons
 
-    Access My Addons (puzzle icon).
-
-    Remove all except:
-
-        Cinemeta
-
-        OpenSubtitles
-
-        Local Files
+* Open the app and login with the credentials you used to sign up.
+* Navigate to the `Addons` section on the left, and to `My Addons`.
+* If you wish to keep it tidy, proceed to uninstall all addons _except_ the default ones, which cannot be removed:
+  - Cinemeta
+  - OpenSubtitles V3
+  - OpenSubtitles
+  - Local Files
 
 
+### 4. Install and configure Torrentio
+
+* Go to [torrentio.strem.fun/configure](https://torrentio.strem.fun/configure).
+* Choose these settings initially, but feel free to experiment to something that works best for you.
+  - `Providers` - Select all
+  - `Sorting` - By quality then size
+  - `Priority foreign language` - According to your preference (or None)
+  - `Exclude Qualities` -  Check 480p, CAM and Screener. Depending on what you select, torrents from these type of video resolutions won't show up in Stremio.
+  - `Max Results per Quality` - Leave blank
+  - `Debrid provider` - RealDebrid
+  - `RealDebrid API Key` - Paste the API Key you have from RealDebrid
+  - `Debrid options` - Select both options
+* Click `Install` after all options have been populated. This will open Stremio with a window prompting you install the `Torrentio RD` addon. Click `Install` again in Stremio and this will complete the configuration.
 
 
-# 4. Install Torrentio
-
-    Go to [torrentio.strem.fun/configure](https://torrentio.strem.fun/configure).
-
-    Select Real-Debrid as your debrid provider.
-
-    Authorize via Real-Debrid's API.
-    [Reddit+3Reddit+3Reddit+3](https://www.reddit.com/r/Stremio/comments/z5zj5y/how_to_use_stremio/?utm_source=chatgpt.com)
-
-# 5. Configure Torrentio
-
-Recommended settings:
-
-    Providers: Select all.
-
-    Sorting: By quality, then size.
-
-    Exclude Qualities: Check CAM and Screener.
-
-    Max Results per Quality: Leave blank.
-
-    Show P2P Links for Uncached: Optional; enables direct P2P links.
-
-
-# 6. Optional: Install Cyberflix
-
-    Visit [cyberflix.strem.fun/configure](https://cyberflix.strem.fun/configure).
-
-    Adds curated categories like Netflix Movies Popular.
-    [Reddit](https://www.reddit.com/r/Stremio/comments/16xy59r/stremio_torrentio_debrid_a_howto_guide/?utm_source=chatgpt.com)
-
-# 7. Streaming Tips
-
-    For 4K streaming without buffering, a debrid service is recommended.
-
-    Direct P2P streaming may cause buffering and legal concerns.
-    [Reddit+7Reddit+7Reddit+7](https://www.reddit.com/r/Stremio/comments/1i5p22l/4k/?utm_source=chatgpt.com)
+### 6. Optional (Recommended): Install Trakt TV addon
+#### TO DO
